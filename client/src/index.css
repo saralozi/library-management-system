@@ -1,0 +1,174 @@
+:root {
+  --library-green-dark: #073c2e;
+  --library-green: #0d513e;
+  --library-green-soft: #e6f0eb;
+
+  --library-gold: #bc8127;
+  --library-gold-soft: #fbefd9;
+
+  --library-background: #f7f5ef;
+  --library-surface: #fffefa;
+  --library-text: #24352f;
+  --library-muted: #6f7773;
+  --library-border: #deded5;
+
+  --library-shadow:
+    0 14px 34px
+    rgba(26, 50, 40, 0.08);
+
+  font-family:
+    system-ui,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+
+  color:
+    var(--library-text);
+
+  background:
+    var(--library-background);
+
+  color-scheme: light;
+
+  font-synthesis: none;
+  text-rendering:
+    optimizeLegibility;
+
+  -webkit-font-smoothing:
+    antialiased;
+
+  -moz-osx-font-smoothing:
+    grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+
+  background:
+    var(--library-background);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+
+.app-page-content {
+  width: 100%;
+  min-width: 0;
+}
+
+/* =========================
+   Shared page spacing
+   Regular + admin pages
+========================= */
+
+.library-main > .app-page,
+.admin-main > .app-page {
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+
+  padding:
+    44px
+    clamp(40px, 4vw, 58px)
+    64px;
+}
+
+.app-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+
+  margin-bottom: 28px;
+}
+
+.app-page-heading {
+  min-width: 0;
+}
+
+.app-page-title {
+  margin: 0;
+
+  color: var(--library-green-dark);
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(2.6rem, 3.5vw, 3.5rem);
+
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.app-page-description {
+  margin: 10px 0 0;
+
+  color: var(--library-muted);
+
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.app-page-content {
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .library-main > .app-page,
+  .admin-main > .app-page {
+    padding:
+      32px
+      26px
+      48px;
+  }
+}
+
+@media (max-width: 600px) {
+  .library-main > .app-page,
+  .admin-main > .app-page {
+    padding:
+      24px
+      18px
+      36px;
+  }
+
+  .app-page-header {
+    margin-bottom: 20px;
+  }
+
+  .app-page-title {
+    font-size: 2.25rem;
+  }
+}

@@ -1,0 +1,16 @@
+client/node_modules/
+server/node_modules/
+
+client/dist/
+server/dist/
+
+server/.env
+server/.env.test
+server/src/generated/
+
+*.log
+.DS_Store
+
+.env
+.env.local
+.env.*.local
